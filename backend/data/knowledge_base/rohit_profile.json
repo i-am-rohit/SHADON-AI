@@ -1,0 +1,89 @@
+{
+  "profile_summary": "Rohit Gusain is a Programme Manager and AI/ML Engineer with 5.5+ years of experience in Generative AI, LLMs, Computer Vision, NLP, and Data Analytics. Currently leading AI and digital transformation initiatives at VLCC Healthcare.",
+
+  "quick_facts": {
+    "name": "Rohit Gusain",
+    "dob": "1996-10-28",
+    "location": "New Delhi, India",
+    "role": "Programme Manager – AI & Digital Innovation",
+    "current_company": "VLCC Healthcare",
+    "experience_years": "5.5+",
+    "primary_skills": ["Generative AI", "Computer Vision", "NLP", "LLMs", "Data Analytics"]
+  },
+
+  "contact": {
+    "phone": "+91-8130464346",
+    "emails": ["jhurohit@gmail.com", "contact@meetrohit.in"],
+    "website": "https://meetrohit.in",
+    "linkedin": "linkedin.com/in/rohit-gusain-4aa831142",
+    "github": "github.com/i-am-rohit"
+  },
+
+  "skills_flat": [
+    "Python", "SQL", "HTML", "CSS", "JavaScript",
+    "Machine Learning", "Deep Learning", "Computer Vision", "NLP", "LLMs",
+    "LangChain", "TensorFlow", "PyTorch", "OpenCV", "HuggingFace",
+    "Django", "Flask", "React", "Streamlit",
+    "AWS", "Docker", "Git",
+    "FAISS", "ChromaDB",
+    "Power BI", "Tableau"
+  ],
+
+  "experience_summary": [
+    "Programme Manager at VLCC Healthcare (2023–Present): Leading AI transformation, built SWISS system, Shadon AI assistant, HR chatbot.",
+    "Data Analyst at SISL Infotech (NIC) (2022–2023): Built dashboards, automated pipelines.",
+    "Senior Analyst at GlobalLogic (Google) (2021–2022): Worked on ML datasets, improved NLP accuracy.",
+    "Software Engineer at Prakhar Software (2020–2021): Backend + ML integrations."
+  ],
+
+  "key_projects": [
+    {
+      "name": "SWISS – Smart Workforce & Inventory Surveillance System",
+      "description": "AI video analytics system for workforce monitoring, inventory tracking, and real-time insights.",
+      "tech": ["YOLO", "OpenCV", "TensorFlow", "FastAPI", "AWS"],
+      "impact": "Reduced manual audit effort by 60%"
+    },
+    {
+      "name": "Shadon – AI Voice Assistant",
+      "description": "Personal AI assistant with RAG, memory system, and dual-model architecture.",
+      "tech": ["LangChain", "Ollama", "FAISS", "Django", "React"],
+      "impact": "Improved productivity and intelligent automation"
+    },
+    {
+      "name": "AI HR Assistant",
+      "description": "Chatbot for HR automation including resume screening and sentiment analysis.",
+      "tech": ["Rasa", "Django", "LLM"],
+      "impact": "Reduced HR workload by 35%"
+    },
+    {
+      "name": "Driver Drowsiness Detection",
+      "description": "Real-time fatigue detection using computer vision.",
+      "tech": ["OpenCV", "Dlib", "TensorFlow"],
+      "impact": "Achieved 93.9% accuracy"
+    }
+  ],
+
+  "education": [
+    "M.Tech in Artificial Intelligence (2020–2022)",
+    "B.Tech in Electronics & Communication (2015–2019)"
+  ],
+
+  "certifications": [
+    "Machine Learning with Python – IBM",
+    "Data Science – ExcelR",
+    "Generative AI & LLMs – DeepLearning.AI",
+    "AWS Cloud Foundations",
+    "Tableau Certification"
+  ],
+
+  "knowledge_chunks": [
+    "Rohit Gusain specializes in Generative AI, LLMs, and Computer Vision.",
+    "He currently works at VLCC Healthcare leading AI initiatives.",
+    "He built SWISS, an AI video analytics system for workforce and inventory tracking.",
+    "He developed Shadon, a personal AI assistant with RAG and voice capabilities.",
+    "He has experience in Django, React, LangChain, and FAISS.",
+    "He previously worked with Google projects via GlobalLogic improving NLP models.",
+    "He has built HR chatbots using RASA and machine learning.",
+    "He has strong experience in AWS, Docker, and scalable AI systems."
+  ]
+}
